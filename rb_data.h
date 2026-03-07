@@ -1,1 +1,1 @@
-#define size 1000
+#define size 10

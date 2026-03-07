@@ -1,23 +1,25 @@
 #include <stdio.h>
 #include <ctype.h>
-#include "rb_data"
+#include <string.h>
+#include "rb_data.h"
 
-void remove_blanks(s);
+void remove_blanks(char str[]);
 
 int main()
 {
-	char s[size] = {0};
+	char s[size] = {"\0"};
 	
 	printf("--------------------\n");
+	printf("The program reads input from keyboard (up to and included newline) or file (entire content), \nthen removes all whitespace.\nThe maximum input size: %d.\n\n", size);
 	printf("Please enter a string:\n");
-	scanf("%s\n", &s);
+	fgets(s, size + 1, stdin);
 	printf("The Input string:\n%s\n", s);
 	remove_blanks(s);
-	printf("the string at the end of the function:\n%s\n", s);
+	printf("The string at the end of the function:\n%s\n", s);
 	return 0;
 }
 
-void remove_blanks(str)
+void remove_blanks(char str[])
 {
 	printf("The string as received by the function:\n%s\n", str);
 }
