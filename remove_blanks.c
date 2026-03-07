@@ -16,10 +16,12 @@ int main()
 	printf("The Input string:\n%s\n", s);
 	remove_blanks(s);
 	printf("The string at the end of the function:\n%s\n", s);
+	printf("The new string length: %d\n", strlen(s));
 	return 0;
 }
 
 void remove_blanks(char str[])
 {
 	printf("The string as received by the function:\n%s\n", str);
+	printf("The string length as received by the function: %d\n", strlen(str));
 }
