@@ -25,16 +25,20 @@ int main()
 
 void remove_blanks(char str[])
 {
-	int i;
+	int i, j;
+	i = j = 0;
 	
 	printf("The string as received by the function:\n%s\n", str);
 	printf("The string length as received by the function: %d\n", strlen(str));
 	
-	for (i = 0; i < strlen(str); i++)
-		if (isspace(str[i]))
+	while (str[j] != '\0')
+	{
+		if (!isspace(str[j]))
 		{
-			str[i] = 0;
-			strcat(str, &str[i+1]);
-			i--;
+			str[i] = str[j];
+			i++;
 		}
+		j++;
+	}
+	str[i] = '\0';
 }
