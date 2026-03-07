@@ -1,1 +1,1 @@
-#define size 10
+#define STR_SIZE 10
