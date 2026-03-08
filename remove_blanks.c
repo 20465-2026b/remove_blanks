@@ -1,10 +1,11 @@
 /*
-* The program reads input from the keyboard/file (up to and including newline).
-* Then removes all whitespace characters in-place.
-* Input: A one-line string including the newline character (up to max size of STR_SIZE, including newline).
-* Output: The input variable, after removing any whitespace.
-* The operation is performed by the remove_blanks function.
-*/
+ * The program reads input from the keyboard/file (up to and including newline).
+ * Then removes all whitespace characters in-place.
+ *
+ * Input: A one-line string including the newline character (up to max size of STR_SIZE, including newline).
+ * Output: The input variable, after removing any whitespace.
+ * The operation is performed by the remove_blanks function.
+ */
 #include "remove_blanks.h"
 
 int main()
@@ -25,9 +26,8 @@ int main()
 	return 0;
 }
 
-/*
- * Function: remove_blanks
- * Description: Removes all whitespace from a string in-place by shifting characters.
+/* Description:
+ * Removes all whitespace from a string in-place by shifting characters.
  *
  * Algorithm:
  * 1. Use index 'j' to scan and 'i' to write non-whitespace characters.
@@ -36,13 +36,11 @@ int main()
  * 4. Terminate the modified string with a null-character '\0' at index 'i'.
  *
  * Assumptions:
- * - Input is a valid null-character '\0' terminated string (supports empty strings).
- * - The 'str' buffer is modifiable (not a string literal).
- * - Uses standard isspace() logic (covers space, tab, newline, etc.).
+ * - Input is a valid null-character '\0' terminated string.
  */
 void remove_blanks(char str[])
 {
-	int i, j; /* Character index */
+	int i, j;
 	i = j = 0;
 	
 	printf("The string as received by the function:\n%s\n", str);
