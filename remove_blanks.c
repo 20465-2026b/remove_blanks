@@ -5,7 +5,7 @@
 * Output: The input variable, after removing any whitespace.
 * The operation is performed by the remove_blanks function.
 */
-#include "rb_data.h"
+#include "remove_blanks.h"
 
 int main()
 {
