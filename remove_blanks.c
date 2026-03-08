@@ -1,9 +1,4 @@
-#include <stdio.h>
-#include <ctype.h>
-#include <string.h>
 #include "rb_data.h"
-
-void remove_blanks(char str[]);
 
 int main()
 {
