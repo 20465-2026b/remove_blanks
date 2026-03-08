@@ -1,0 +1,13 @@
+--------------------
+* The program reads input from keyboard or file (up to and Including newline), 
+* then removes all whitespace.
+* The maximum input size: 10.
+* No specific message or output for empty/whitespace-only input.
+
+Please enter a string:
+The Input string:
+
+The string as received by the function:
+
+The string at the end of the function:
+
