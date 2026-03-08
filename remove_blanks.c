@@ -5,7 +5,7 @@ int main()
 	char s[STR_SIZE];
 	
 	printf("--------------------\n");
-	printf("The program reads input from keyboard (up to and included newline) or file (entire content), \nthen removes all whitespace.\nThe maximum input size: %d.\n\n", STR_SIZE);
+	printf("* The program reads input from keyboard or file (up to and Including newline), \n* then removes all whitespace.\n* The maximum input size: %d.\n* No specific message or output for empty/whitespace-only input.\n\n", STR_SIZE);
 	printf("Please enter a string:\n");
 	fgets(s, STR_SIZE + 1, stdin);
 	printf("The Input string:\n%s\n", s);
