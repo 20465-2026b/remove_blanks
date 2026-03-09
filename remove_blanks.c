@@ -2,8 +2,12 @@
  * The program reads input from the keyboard/file (up to and including newline).
  * Then removes all whitespace characters in-place.
  *
- * Input: A one-line string including the newline character (up to max size of STR_SIZE, including newline).
- * Output: The input variable, after removing any whitespace.
+ * Input: 
+ * A one-line string including the newline character (up to max size of STR_SIZE, including newline).
+ * Output: 
+ * The program displays an input prompt, the raw input, the string as received by the function, 
+ * and the final version of the input variable, after removing any whitespace.
+ * 
  * The operation is performed by the remove_blanks function.
  */
 #include "remove_blanks.h"
